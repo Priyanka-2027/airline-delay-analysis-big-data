@@ -1,0 +1,13 @@
+# R workspace files
+.RData
+.Rhistory
+.Rproj.user/
+
+# Large data files (exceed GitHub 100MB limit — store separately)
+sample_data_used/raw/*.csv
+sample_data_used/processed/
+
+# Temp files
+*.tmp
+*.log
+temp_extract/
