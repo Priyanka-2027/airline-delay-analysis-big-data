@@ -3,9 +3,7 @@
 .Rhistory
 .Rproj.user/
 
-# Large data files (exceed GitHub 100MB limit — store separately)
-sample_data_used/raw/*.csv
-sample_data_used/processed/
+# Large data files are tracked via Git LFS (see .gitattributes)
 
 # Temp files
 *.tmp
